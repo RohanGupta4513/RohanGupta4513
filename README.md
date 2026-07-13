@@ -1,16 +1,34 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Rohan Gupta</h1>
+<h3 align="center">Cybersecurity & AI/ML Student | Future Security Analyst</h3>
 
-<!--
-**RohanGupta4513/RohanGupta4513** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Student of AI/ML & Cyber Security
+- 🔐 Interested in Ethical Hacking & Digital Forensics
+- 💻 Currently learning Python, Networking & Security Tools
+- 📌 Goal: To become a Cyber Security Expert
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+- Programming: Python, C (Basic)
+- Tools: Wireshark, Nmap, Git, Linux
+- Concepts: Networking, OS Basics, Cyber Security Fundamentals
+
+---
+
+## 📂 Projects (Coming Soon 🚧)
+- 🔍 Network Scanner Tool
+- 🔐 Password Strength Checker
+- 📊 Log Analyzer using Python
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://linkedin.com/in/your-link
+- GitHub: https://github.com/RohanGupta4513
+
+---
+
+⭐ *“Learning never stops in Cyber Security”*
