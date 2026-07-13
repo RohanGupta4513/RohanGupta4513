@@ -26,7 +26,7 @@
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: https://linkedin.com/in/your-link
+- LinkedIn: https://linkedin.com/in/rohan-gupta04
 - GitHub: https://github.com/RohanGupta4513
 
 ---
