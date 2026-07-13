@@ -19,9 +19,7 @@
 ---
 
 ## 📂 Projects (Coming Soon 🚧)
-- 🔍 Network Scanner Tool
-- 🔐 Password Strength Checker
-- 📊 Log Analyzer using Python
+
 
 ---
 
